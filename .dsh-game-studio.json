@@ -1,0 +1,17 @@
+{
+  "schema": 3,
+  "managedBy": "dsh-game-studio",
+  "owner": "qianrulin666",
+  "repo": "dsh-games",
+  "title": "植物大战僵尸：做题版 · 游戏墙",
+  "games": [
+    {
+      "folder": "exam-pvz",
+      "title": "植物大战僵尸：做题版",
+      "path": "exam-pvz/",
+      "buildId": "cca69b74a368",
+      "bytes": 1014337
+    }
+  ],
+  "publishedAt": "2026-12-18T07:00:00.000Z"
+}
