@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>植物大战僵尸：做题版 · 在线玩</title>
+<style>
+  :root{--ink:#201b16;--paper:#fff8e8;--blue:#14233f;--gold:#ffd166;--red:#c63c32;--green:#2f7a5a}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%}
+  body{font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:var(--ink);
+    background:
+      radial-gradient(900px 520px at 8% 0%,rgba(255,209,102,.26),transparent 60%),
+      radial-gradient(820px 560px at 95% 85%,rgba(55,150,190,.26),transparent 62%),
+      linear-gradient(150deg,#14233f 0%,#1c3556 55%,#0e1b31 100%);
+    padding:28px 18px 44px}
+  .wrap{max-width:1080px;margin:0 auto}
+  .card{background:var(--paper);border:4px solid var(--ink);border-radius:26px;box-shadow:0 18px 0 rgba(0,0,0,.22);overflow:hidden}
+  .hero{display:grid;grid-template-columns:1.06fr .94fr;gap:0}
+  .left{padding:42px 16px 36px 44px}
+  .kicker{display:inline-block;background:var(--blue);color:#fff4d6;font-weight:800;font-size:13px;letter-spacing:.04em;padding:7px 15px;border-radius:999px;transform:rotate(-1.5deg)}
+  h1{font-family:"KaiTi","STKaiti","Microsoft YaHei",serif;font-size:clamp(36px,5.4vw,62px);line-height:1.05;margin:18px 0 10px;letter-spacing:.01em}
+  h1 .red{color:var(--red);display:block;font-size:1.08em}
+  .sub{font-size:16px;line-height:1.75;color:#514333;font-weight:600;margin:0 0 22px}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 25px;padding:0;list-style:none}
+  .facts li{font-size:12.5px;font-weight:800;color:#4b3c2f;background:#fffdf5;border:1.5px solid #d8c5a6;border-radius:999px;padding:6px 12px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .play{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#2b211b;font-weight:900;font-size:22px;text-decoration:none;border:3px solid var(--ink);border-radius:15px;padding:14px 30px;box-shadow:0 5px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+  .play:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--ink)}
+  .ghost{display:inline-block;color:#4b3c2f;font-weight:800;font-size:13px;text-decoration:none;border-bottom:2px dashed #ad987c;padding-bottom:2px}
+  .right{position:relative;min-height:390px;background:linear-gradient(160deg,#f6e5be,#d7e8dc)}
+  .right img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .right:after{content:"";position:absolute;inset:0;box-shadow:inset 8px 0 22px rgba(60,40,20,.12);pointer-events:none}
+  .band{padding:22px 30px 26px;background:#173152;color:#f8eed9;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .band div{background:rgba(255,247,225,.08);border:1px solid rgba(255,226,160,.26);border-radius:13px;padding:12px 14px}
+  .band b{display:block;color:#ffe08a;font-size:15px;margin-bottom:4px}
+  .band span{font-size:11.5px;line-height:1.65;color:#cfdcee}
+  .note{max-width:920px;margin:20px auto 0;text-align:center;color:#b9c8db;font-size:12px;line-height:1.8}
+  .note a{color:#ffe08a}
+  @media(max-width:760px){.hero{grid-template-columns:1fr}.left{padding:30px 24px 26px}.right{min-height:250px;order:-1}.band{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="card">
+    <div class="hero">
+      <div class="left">
+        <span class="kicker">★ 期末答案保卫战 · 文具大作战</span>
+        <h1>植物大战僵尸<span class="red">做题版</span></h1>
+        <p class="sub">用钢笔射墨滴、用橡皮挡书怪，选好本场文具，在六场考试里守住你的答案。还能围观 AI 在实验室里进化学习，再挑战 750 分高考僵王！</p>
+        <ul class="facts">
+          <li>26 种文具植物全解锁</li>
+          <li>6 大关卡 + 传送带僵王</li>
+          <li>AI 学习实验室</li>
+          <li>750 分高考评分 · 五档录取</li>
+        </ul>
+        <div class="actions">
+          <a class="play" href="exam-pvz/">开始答题 →</a>
+          <a class="ghost" href="https://github.com/qianrulin666/dsh-games" target="_blank" rel="noopener">查看 GitHub 仓库</a>
+        </div>
+      </div>
+      <div class="right"><img src="assets/cover.jpg" alt="植物大战僵尸：做题版 封面"></div>
+    </div>
+    <div class="band">
+      <div><b>26 种原创文具植物</b><span>钢笔、橡皮、台灯、修正贴、量角器……每株都有独立机制与立绘。</span></div>
+      <div><b>AI 真的在学习</b><span>4 个策略基因、进化搜索、逐轮日志与学习曲线，全在游戏里看得见。</span></div>
+      <div><b>750 分高考僵王</b><span>卷面 300 + 完卷 180 + 橡皮擦 120 + 效率 90 + 击退 60，五档大学录取。</span></div>
+      <div><b>离线单文件</b><span>约 1 MB，全部程序化 Canvas 与 Web Audio，无外部素材依赖。</span></div>
+    </div>
+  </section>
+  <p class="note">同人学习作品，与 PopCap / EA 无关联。整个游戏与 AI 学习实验室均为原创程序化实现。<br>玩法说明与源码见 <a href="https://github.com/qianrulin666/dsh-games" target="_blank" rel="noopener">GitHub 仓库</a>。</p>
+</div>
+</body>
+</html>
